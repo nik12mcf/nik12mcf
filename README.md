@@ -35,8 +35,8 @@
 |:--|:--|:-:|:-:|
 | [**nik12mcf.github.io**](https://github.com/nik12mcf/nik12mcf.github.io) | Neuvoria web pages: challenge links, support, privacy | `HTML` | 1 week ago |
 | [**study-arcade**](https://github.com/nik12mcf/study-arcade) | Recreate the old quizlet gravity game | `JavaScript` | 1 month ago |
-| [**screen-upscaler**](https://github.com/nik12mcf/screen-upscaler) | macOS app: record a screen region and AI-upscale it to 1080p–4K at any FPS — Real-ESRGAN (Core ML, Neural Engine), Apple VideoToolbox super-resolution, or FlashVSR via fal.ai | `Swift` | 1 month ago |
-| [**osrs-scripts**](https://github.com/nik12mcf/osrs-scripts) | Screen-reading Python scripts for Old School RuneScape: record an agility course once, then run laps automatically | `Python` | 1 month ago |
+| [**screen-upscaler**](https://github.com/nik12mcf/screen-upscaler) | macOS app: record a screen region and AI-upscale it to 1080p–4K at any FPS — Real-ESRGAN (Core ML, Neural Engine), Apple VideoToolbox super-resolution, or FlashVSR via fal.ai | `Swift` | 2 months ago |
+| [**osrs-scripts**](https://github.com/nik12mcf/osrs-scripts) | Screen-reading Python scripts for Old School RuneScape: record an agility course once, then run laps automatically | `Python` | 2 months ago |
 | [**personal-website**](https://github.com/nik12mcf/personal-website) | Personal Website to Display Resume and Personal Projects | `TypeScript` | 5 months ago |
 | [**Mashey_Asteroid**](https://github.com/nik12mcf/Mashey_Asteroid) | Mashey's Technical Interview Repo. | `Python` | 5 years ago |
 
